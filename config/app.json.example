@@ -1,0 +1,10 @@
+{
+  "backendPort": 8000,
+  "frontendPort": 3000,
+  "exiftoolPath": "tools/exiftool/exiftool.exe",
+  "ffmpegPath": "tools/ffmpeg/bin/ffmpeg.exe",
+  "ffprobePath": "tools/ffmpeg/bin/ffprobe.exe",
+  "tempDir": "temp",
+  "outputDir": "output",
+  "logsDir": "logs"
+}
